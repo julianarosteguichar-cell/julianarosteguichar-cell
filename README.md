@@ -20,24 +20,25 @@ I process **30,000–50,000 product records a day** for around **20 corporate cl
 
 Desde 2016 trabajo en análisis de datos e inteligencia comercial. Proceso entre 30.000 y 50.000 registros diarios para unos 20 clientes corporativos. Normalizo marcas y modelos, automatizo controles de calidad y diseño tableros para comparar ofertas equivalentes.
 
-En mi [portfolio en español](https://julianarosteguichar-cell.github.io/#projects) podés probar los seis proyectos con datos ficticios. Para empezar, elegí **Marketplace** en la [demo de e-commerce](https://julianarosteguichar-cell.github.io/proyectos/ecommerce/) y compará las demoras y las devoluciones de 2024 y 2025.
+En mi [portfolio en español](https://julianarosteguichar-cell.github.io/#projects) podés probar los siete proyectos con datos ficticios. En el [simulador de precios](https://julianarosteguichar-cell.github.io/lab/) podés variar el stock y comparar la contribución estimada. Para explorar otro caso, elegí **Marketplace** en la [demo de e-commerce](https://julianarosteguichar-cell.github.io/proyectos/ecommerce/) y compará las demoras y las devoluciones de 2024 y 2025.
 
 </details>
 
-## Six interactive projects
+## Seven interactive projects
 
 All projects use **synthetic data**. Select a project name for the source code or open a demo to explore the results.
 
 | Project & source | What you can explore | Demo |
 | --- | --- | --- |
-| [**Data Engineering Platform**](https://github.com/julianarosteguichar-cell/data-engineering-platform) | Trace 32,280 orders from PostgreSQL to a delivery dashboard. Compare late shipments and returns by channel. | [Explore orders ↗](https://julianarosteguichar-cell.github.io/proyectos/ecommerce/) |
-| [**Sales & Profitability**](https://github.com/julianarosteguichar-cell/ventas-powerbi) | Investigate why Marketplace sales rose 30.4% while contribution fell 23.3%. Includes 21 DAX measures. | [Filter sales ↗](https://julianarosteguichar-cell.github.io/en.html#projects) |
-| [**Fintech Analytics**](https://github.com/julianarosteguichar-cell/fintech-analytics) | Review 100,000 payment attempts and investigate 1,797 settlement discrepancies flagged by SQL. | [Audit payments ↗](https://fintech-analytics-julian.streamlit.app/) |
-| [**Sistema de Precios**](https://github.com/julianarosteguichar-cell/sistema-precios-demo) | Match listings across three retailers, inspect ambiguous matches and compare installment plans. | [Compare offers ↗](https://precios-julian.streamlit.app/) |
-| [**Retail Intelligence**](https://github.com/julianarosteguichar-cell/retail-intelligence-platform) | Follow 30 days of price changes by model and retailer with incremental ETL and quality checks. | [Track prices ↗](https://retail-julian.streamlit.app/) |
-| [**AI Data Assistant**](https://github.com/julianarosteguichar-cell/ai-data-assistant) | Choose a business question and inspect the validated read-only SQL, results and chart. | [Explore SQL ↗](https://ai-data-julian.streamlit.app/) |
+| [**Predictive Pricing Intelligence**](https://github.com/julianarosteguichar-cell/julianarosteguichar-cell.github.io/tree/main/lab) | Compare three demand models trained and evaluated on 1,260 synthetic observations. Explore 41 prices per scenario and inspect test errors. | [Simulate pricing ↗](https://julianarosteguichar-cell.github.io/lab/?lang=en) |
+| [**Data Engineering Platform**](https://github.com/julianarosteguichar-cell/data-engineering-platform) | Trace 32,280 orders from PostgreSQL to a delivery dashboard. Compare late shipments and returns by channel. | [Explore orders ↗](https://julianarosteguichar-cell.github.io/proyectos/ecommerce/en.html) |
+| [**Sales & Profitability**](https://github.com/julianarosteguichar-cell/ventas-powerbi) | Investigate why Marketplace sales rose 30.4% while contribution fell 23.3%. Includes 21 DAX measures. | [Filter sales ↗](https://julianarosteguichar-cell.github.io/en.html#sales) |
+| [**Fintech Analytics**](https://github.com/julianarosteguichar-cell/fintech-analytics) | Review 100,000 payment attempts and investigate 1,797 settlement discrepancies flagged by SQL. | [Audit payments ↗](https://fintech-analytics-julian.streamlit.app/?lang=en) |
+| [**Sistema de Precios**](https://github.com/julianarosteguichar-cell/sistema-precios-demo) | Match listings across three retailers, inspect ambiguous matches and compare installment plans. | [Compare offers ↗](https://precios-julian.streamlit.app/?lang=en) |
+| [**Retail Intelligence**](https://github.com/julianarosteguichar-cell/retail-intelligence-platform) | Follow 30 days of price changes by model and retailer with incremental ETL and quality checks. | [Track prices ↗](https://retail-julian.streamlit.app/?lang=en) |
+| [**AI Data Assistant**](https://github.com/julianarosteguichar-cell/ai-data-assistant) | Choose a business question and inspect the validated read-only SQL, results and chart. | [Explore SQL ↗](https://ai-data-julian.streamlit.app/?lang=en) |
 
-The Streamlit demos are in Spanish. If a demo is asleep, select the wake-up button to start it.
+Streamlit demos include Spanish and English views. If a demo is asleep, select the wake-up button to start it.
 
 ## Tools by workflow
 
@@ -46,6 +47,7 @@ The Streamlit demos are in Spanish. If a demo is asleep, select the wake-up butt
 | Data collection & matching | Python, pandas, REST APIs, Excel |
 | Storage & transformation | SQL, PostgreSQL, MySQL, SQLite, dbt |
 | Orchestration & testing | Apache Airflow, Docker, GitHub Actions, pytest |
+| Demand modeling | scikit-learn, XGBoost, NumPy, FastAPI |
 | Reporting & visualization | Power BI, DAX, Power Query, Streamlit, Plotly |
 
 [![E-commerce pipeline integration tests](https://github.com/julianarosteguichar-cell/data-engineering-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/julianarosteguichar-cell/data-engineering-platform/actions/workflows/ci.yml)
